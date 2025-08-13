@@ -1,0 +1,23 @@
+Instruções do P2P
+
+Utilize um terminal para cada No.
+
+java NoP2P No1 8001  // Terminal 1
+java NoP2P No2 8002  // Terminal 2
+java NoP2P No3 8003  // Terminal 3
+
+Lista de Comandos:
+
+1) connect localhost 8002 - Conectar ao nó na porta 8002
+
+2) send Olá pessoal! - Enviar mensagem para todos os peers
+
+3) list - Listar peers conectados
+
+4)quit - Sair
+
+Exemplo de uso:
+No1> connect localhost 8002
+No1> connect localhost 8003
+No1> send Olá da rede P2P!
+No1> list
